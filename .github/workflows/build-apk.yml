@@ -60,9 +60,11 @@ jobs:
       - name: Build Debug APK
         working-directory: android
         run: |
+          echo "android.kotlinVersion=1.9.25" >> gradle.properties
           echo "kotlinVersion=1.9.25" >> gradle.properties
+          sed -i 's/1\.9\.24/1.9.25/g' build.gradle gradle.properties || true
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon -PkotlinVersion=1.9.25
+          ./gradlew assembleDebug --no-daemon -Pandroid.kotlinVersion=1.9.25 -PkotlinVersion=1.9.25
 
       - name: Copy APK artifact
         run: |
