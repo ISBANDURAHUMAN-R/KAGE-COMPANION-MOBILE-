@@ -1,21 +1,32 @@
 # ◈ KAGE COMPANION — Mobile Companions
 
-\<p align="center">   \<img width="2172" alt="KAGE COMPANION Mobile Banner" src="YOUR_MOBILE_BANNER_URL" /> \</p>
+# ◈ KAGE COMPANION — Mobile Companions
 
-\<p align="center">   \<strong>KAGE & KAGE-CHAN\</strong>\<br>   Interactive Mobile Companions for Android \</p>
+<p align="center">
+  <img width="2172" alt="KAGE COMPANION Mobile Banner" src="YOUR_MOBILE_BANNER_URL" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="#">\<img src="[https://img.shields.io/badge/Platform-Android-3DDC84.svg](https://img.shields.io/badge/Platform-Android-3DDC84.svg)" alt="Platform">\</a>
-&#x20; \<a href="LICENSE">\<img src="[https://img.shields.io/badge/License-MIT-white.svg](https://img.shields.io/badge/License-MIT-white.svg)" alt="License">\</a>
-&#x20; \<a href="#">\<img src="[https://img.shields.io/badge/Framework-Android-black.svg](https://img.shields.io/badge/Framework-Android-black.svg)" alt="Framework">\</a>
-&#x20; \<a href="#">\<img src="[https://img.shields.io/badge/Database-Local%20Storage-red.svg](https://img.shields.io/badge/Database-Local%20Storage-red.svg)" alt="Database">\</a>
-&#x20; \<a href="#">\<img src="[https://img.shields.io/badge/Privacy-Offline-success.svg](https://img.shields.io/badge/Privacy-Offline-success.svg)" alt="Privacy">\</a>
-\</p>
+<p align="center">
+  <strong>KAGE & KAGE-CHAN</strong><br>
+  Interactive Mobile Companions for Android
+</p>
 
-\<p align="center">
-&#x20; \<a href="#">\<img src="[https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge\&logo=android\&logoColor=white)" alt="Download Android APK">\</a>
-&#x20; \<a href="#">\<img src="[https://img.shields.io/badge/Release-Coming%20Soon-ff1a2b?style=for-the-badge](https://img.shields.io/badge/Release-Coming%20Soon-ff1a2b?style=for-the-badge)" alt="Release">\</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/License-MIT-white.svg" alt="License">
+  <img src="https://img.shields.io/badge/Framework-Android-black.svg" alt="Framework">
+  <img src="https://img.shields.io/badge/Database-Local%20Storage-red.svg" alt="Database">
+  <img src="https://img.shields.io/badge/Privacy-Offline-success.svg" alt="Privacy">
+</p>
+
+<p align="center">
+  <a href="#">
+    <img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK">
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Release-Coming%20Soon-ff1a2b?style=for-the-badge" alt="Release">
+  </a>
+</p>
 
 ---
 
