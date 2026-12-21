@@ -1,9 +1,9 @@
 # ◈ KAGE COMPANION — Mobile Companions
 
-# ◈ KAGE COMPANION — Mobile Companions
+
 
 <p align="center">
-  <img width="2172" alt="KAGE COMPANION Mobile Banner" src="YOUR_MOBILE_BANNER_URL" />
+  <img width="2172" alt="KAGE COMPANION Mobile Banner" src="https://github.com/user-attachments/assets/b33538c9-397a-4465-bd0e-da2d2f434b7c" />
 </p>
 
 <p align="center">
