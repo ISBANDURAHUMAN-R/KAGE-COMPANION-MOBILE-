@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Android build outputs
+android/app/build/
+android/build/
+android/.gradle/
+*.apk
+*.aab
+
+# Signing secrets & keystores (never commit)
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+key.properties
+
+# Local / env
+.env
+.env*.local
+.DS_Store
+Thumbs.db
+*.log
