@@ -20,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="#">
+  <a href="https://github.com/ISBANDURAHUMAN-R/KAGE-COMPANION-MOBILE-/releases/download/v1.0.0-debug/KAGE-Companion-debug.apk">
     <img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK">
   </a>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Release-Coming%20Soon-ff1a2b?style=for-the-badge" alt="Release">
+  <a href="https://github.com/ISBANDURAHUMAN-R/KAGE-COMPANION-MOBILE-/releases/latest">
+    <img src="https://img.shields.io/badge/Release-v1.0.0-ff1a2b?style=for-the-badge" alt="Release">
   </a>
 </p>
 
@@ -196,7 +196,7 @@ The application includes dedicated settings sections:
 
 ### Option A: Android APK
 
-1. Download the latest KAGE COMPANION Android APK from the Releases section.
+1. Download the latest KAGE COMPANION Android APK directly: [KAGE-Companion-debug.apk](https://github.com/ISBANDURAHUMAN-R/KAGE-COMPANION-MOBILE-/releases/download/v1.0.0-debug/KAGE-Companion-debug.apk) (or visit [GitHub Releases](https://github.com/ISBANDURAHUMAN-R/KAGE-COMPANION-MOBILE-/releases/latest)).
 2. Open the downloaded APK.
 3. Allow installation from the relevant source if Android requests permission.
 4. Follow the installation instructions.
