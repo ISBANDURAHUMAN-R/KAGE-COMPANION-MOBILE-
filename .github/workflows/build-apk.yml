@@ -57,6 +57,17 @@ jobs:
           mkdir -p "$DEST"
           cp android-native/*.kt "$DEST/"
 
+      - name: Bundle JS & assets for standalone offline APK
+        run: |
+          mkdir -p android/app/src/main/assets android/app/src/main/res
+          npx expo export:embed \
+            --platform android \
+            --dev false \
+            --entry-file node_modules/expo/AppEntry.js \
+            --bundle-output android/app/src/main/assets/index.android.bundle \
+            --assets-dest android/app/src/main/res
+          ls -lh android/app/src/main/assets/index.android.bundle
+
       - name: Build Debug APK
         working-directory: android
         run: |
@@ -91,12 +102,13 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0.0-debug
-          name: KAGE Companion Mobile v1.0.0 (Debug APK)
+          name: KAGE Companion Mobile v1.0.0
           body: |
-            Automated Android Debug APK build for **KAGE Companion Mobile**.
+            Standalone offline Android APK build for **KAGE Companion Mobile** (includes bundled JS & assets — no Metro server required).
             Download `KAGE-Companion-debug.apk` below to install on your Android device.
           files: KAGE-Companion-debug.apk
           draft: false
-          prerelease: true
+          prerelease: false
+          make_latest: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
