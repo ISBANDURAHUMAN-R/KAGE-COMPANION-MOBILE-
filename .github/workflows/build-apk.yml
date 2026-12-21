@@ -60,11 +60,21 @@ jobs:
       - name: Build Debug APK
         working-directory: android
         run: |
-          echo "android.kotlinVersion=1.9.25" >> gradle.properties
-          echo "kotlinVersion=1.9.25" >> gradle.properties
-          sed -i 's/1\.9\.24/1.9.25/g' build.gradle gradle.properties || true
+          cat <<'EOF' >> build.gradle
+
+          subprojects {
+              tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+                  kotlinOptions {
+                      freeCompilerArgs += [
+                          "-P",
+                          "plugin:androidx.compose.compiler.plugins.kotlin:suppressKotlinVersionCompatibilityCheck=1.9.24"
+                      ]
+                  }
+              }
+          }
+          EOF
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon -Pandroid.kotlinVersion=1.9.25 -PkotlinVersion=1.9.25
+          ./gradlew assembleDebug --no-daemon
 
       - name: Copy APK artifact
         run: |
